@@ -1,0 +1,17 @@
+{
+  "name": "api-structured-logging-otel",
+  "displayName": "Structured JSON Logging, Correlation IDs, and OpenTelemetry Tracing (Structured JSON Logging, Correlation IDs và OpenTelemetry Tracing)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-structured-logging-otel",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Structured JSON Logging, Correlation IDs, and OpenTelemetry Tracing | Structured JSON Logging, Correlation IDs và OpenTelemetry Tracing - Gắn giám sát cho dịch vụ backend bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-structured-logging-otel (Structured JSON Logging, Correlation IDs và OpenTelemetry Tracing) to my current task",
+    "Validate inputs and checklist for api-structured-logging-otel"
+  ]
+}
